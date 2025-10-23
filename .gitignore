@@ -67,6 +67,8 @@ coverage.xml
 *.csv
 *.tsv
 *.data
+# exception
+!data/*.csv 
 *.dat
 *.json
 
